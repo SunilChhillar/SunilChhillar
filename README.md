@@ -26,6 +26,19 @@ I am passionate about combining **strong software engineering principles with mo
 
 # 💼 Work Experience
 
+### GitHub Projects — GenAI & Agentic AI
+
+**Trip Pilot** - Multi-Agent Trip Pilot with supervisor, flight search, hotel recommendations, itinerary and 
+weather information agents. Implemented guardrails and Human-in-the-Loop (HITL) approval workflows. 
+[Trip_Pilot](https://github.com/sunilchhillar/trip_pilot), [Trip_Pilot_A2A](https://github.com/SunilChhillar/trip_pilot_A2A)
+
+`LangChain` `LangGraph` `LangSmith` `Python` `FastAPI` `PostgreSQL` `OpenAI` `HuggingFace` `Ollama` `A2A` `MCP`
+
+**Book Recommender** - Agentic AI RAG [Book_Recommendation](https://github.com/sunilchhillar/book_recommendation)
+
+`LangChain` `LangGraph` `LangSmith` `RAGAS` `Python` `FastAPI` `PostgreSQL` `OpenAI` `HuggingFace` `Ollama` `Qdrant`
+
+##
 ## Consultant, Engineering
 
 ### GlobalLogic (Hitachi Group) | Feb 2025 – Present
@@ -49,19 +62,19 @@ Working on enterprise products and AI-powered solutions across Full Stack Engine
 
 AI-powered decision-support solution for maintenance shutdown management in mining and heavy industries.
 
-`LangChain` `LangGraph` `RAGAS` `Python` `FastAPI` `PostgreSQL` `OpenAI` `HuggingFace` `Ollama` `Qdrant`
+`LangChain` `LangGraph` `RAGAS` `Python` `FastAPI` `PostgreSQL` `OpenAI` `HuggingFace` `Ollama` `Qdrant` `Azure` `Docker` `Kubernetes` `Helm` `GitHub CI/CD` `Claude Code`
 
 **ReviewPilot**
 
 Event-driven multi-agent GitHub Pull Request review system that uses independent AI agents for static analysis, security, code quality, testing and code-style review.
 
-`FastAPI` `LangChain` `LangGraph` `LangSmith` `OpenAI` `PostgreSQL` `HuggingFace` `Ollama` `MCP`
+`FastAPI` `LangChain` `LangGraph` `LangSmith` `OpenAI` `PostgreSQL` `HuggingFace` `Ollama` `MCP` `Github Copilot` `Azure` `Docker` `Kubernetes` `Helm` `GitHub CI/CD`
 
 **Location Intelligence**
 
 Geospatial analytics platform enabling location-based business decisions through map-based analysis.
 
-`Node.js` `React` `JavaScript` `TypeScript` `PostgreSQL` `Sequelize` `BullMQ`, ` REST APIs`
+`Node.js` `React` `JavaScript` `TypeScript` `PostgreSQL` `Sequelize` `BullMQ`, ` REST APIs` `Sequelize` `BullMQ` `Claude Code` `Azure` `Docker` `Kubernetes` `Helm` `GitHub CI/CD`
 
 **Alteryx Server**
 
@@ -88,7 +101,7 @@ Worked on logistics and transportation platforms covering:
 
 **Technologies**
 
-`Node.js` `NestJS` `JavaScript` `TypeScript` `React` `Redux` `GraphQL` `Kafka` `MongoDB` `CosmosDB`
+`Node.js` `NestJS` `JavaScript` `TypeScript` `React` `Redux` `GraphQL` `Kafka` `MongoDB` `CosmosDB` `MSSQL` `Kafka` `Redis` `Microservices` `REST APIs` `Github Copilot` `TypeORM` `Mongoose` `Azure` `Docker` `Kubernetes` `Helm` `GitHub CI/CD`
 
 ---
 
@@ -111,7 +124,7 @@ Areas included:
 
 **Technologies**
 
-`Node.js` `JavaScript` `TypeScript` `Express.js` `MongoDB` `REST APIs` `Microservices`
+`Node.js` `JavaScript` `TypeScript` `Express.js` `MongoDB` `REST APIs` `Microservices` `Docker` `GitHub CI/CD`
 
 ---
 
@@ -134,7 +147,7 @@ Worked on large-scale travel technology platforms and booking systems.
 
 **Technologies**
 
-`.NET` `C#` `ASP.NET MVC` `.NET Core` `Node.js` `JavaScript` `SQL` `REST APIs` `WCF`
+`.NET` `C#` `ASP.NET MVC` `.NET Core` `Node.js` `JavaScript` `TypeScript` `SQL` `REST APIs` `WCF`
 
 ---
 
@@ -248,17 +261,17 @@ My current focus is on building **production-ready AI applications** that combin
 
 ```text
 ┌─────────────────────────────────────┐
-│          SOFTWARE ENGINEERING       
+│          SOFTWARE ENGINEERING       |
 ├─────────────────────────────────────┤
-│                                     
-│  ⚙️ Scalable Backend Systems        
-│  ⚛️ Modern Web Applications         
-│  🏗️ Microservices                   
-│  🤖 Generative AI                   
-│  🔎 RAG Applications                
-│  🧠 AI Agents                       
-│  🔗 Multi-Agent Systems             
-│                                     
+│                                     │
+│  ⚙️ Scalable Backend Systems       │ 
+│  ⚛️ Modern Web Applications        │ 
+│  🏗️ Microservices                  │ 
+│  🤖 Generative AI                  │ 
+│  🔎 RAG Applications               │ 
+│  🧠 AI Agents                      │  
+│  🔗 Multi-Agent Systems            │ 
+│                                     |
 └─────────────────────────────────────┘
 ```
 
