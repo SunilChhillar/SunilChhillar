@@ -6,7 +6,7 @@
 ## About Me
 
 * **Full Name:** Sunil Kumar
-* **Role:** Consultant, Engineering
+* **Role:** Full Stack Engineer - Consultant
 * **Experience:** 12.6+ Years
 * **Current Organization:** GlobalLogic (Hitachi Group)
 * **Location:** Jhajjar, Haryana, India
@@ -16,9 +16,9 @@
 
 With **12.6+ years of experience in software engineering**, I specialize in designing and developing **scalable, secure, and reliable applications** across Full Stack Development, Backend Engineering and AI.
 
-My core expertise spans **Node.js, JavaScript, TypeScript, NestJS, Express.js, React, REST APIs, GraphQL, Microservices, and Databases**, with extensive experience delivering enterprise applications throughout the software development lifecycle.
+My core expertise spans **Node.js, JavaScript, TypeScript, NestJS, Express.js, React, REST APIs, GraphQL, Microservices, MSSQL, PostgreSQL, MongoDB, Docker/Kubernetes/Helm**, with extensive experience delivering enterprise applications throughout the software development lifecycle.
 
-In recent years, I have expanded my focus into **Generative AI, Retrieval-Augmented Generation (RAG), AI Agents, and Agentic AI**, building intelligent solutions using technologies such as **LangChain, LangGraph, OpenAI, HuggingFace, Ollama, LangSmith, RAGAS, and MCP**.
+In recent years, I have expanded my focus into **Generative AI, Retrieval-Augmented Generation (RAG), AI Agents, and Agentic AI**, building intelligent solutions using technologies such as **Python, FastAPI, LangChain, LangGraph, OpenAI, HuggingFace, Ollama, LangSmith, RAGAS, and MCP**.
 
 I am passionate about combining **strong software engineering principles with modern AI technologies** to build production-ready solutions that solve real business problems.
 
@@ -39,9 +39,9 @@ weather information agents. Implemented guardrails and Human-in-the-Loop (HITL) 
 `LangChain` `LangGraph` `LangSmith` `RAGAS` `Python` `FastAPI` `PostgreSQL` `OpenAI` `HuggingFace` `Ollama` `Qdrant`
 
 ##
-## Consultant, Engineering
+## Full Stack Engineer - Consultant
 
-### GlobalLogic (Hitachi Group) | Feb 2025 – Present
+### GlobalLogic (Hitachi Group) | Feb 2025 – Jul 2026
 
 Working on enterprise products and AI-powered solutions across Full Stack Engineering and Generative AI.
 
